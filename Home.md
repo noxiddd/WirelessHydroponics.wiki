@@ -12,7 +12,7 @@ The [index.php](https://github.com/noxiddd/WirelessHydroponics/blob/master/index
 
 ![Website](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-24%2022-30-04.png)
 
-This page allows the user to control various parts of the system, by opening and closing valves, air pump etc.
+This page([homepage.php](https://github.com/noxiddd/WirelessHydroponics/blob/master/homepage.php)) allows the user to control various parts of the system, by opening and closing valves, air pump etc.
 The code checks for the presence of an Arduino, if not there it prompts the user.
 ![No Arduino?](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-24%2022-28-07.png)
 
