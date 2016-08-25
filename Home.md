@@ -8,4 +8,4 @@ This is the Main page of the website, user logs in here.(Currently has security 
 
 This page allows the user to control various parts of the system, by opening and closing valves, air pump etc
 
-![Homepage]()
+![Homepage](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-24%2022-29-58.png)
