@@ -25,5 +25,5 @@ There are issues reading from the arduino.
 <strong>Methodology<strong>
 
 The intended use is a rapsberry-pi but since a working one is not available, a laptop was used running linux.
-A lamp server was installed(linux:apache2:MySQL:PHP)
+A lamp server was installed(<strong>L<strong>inux:<strong>A<strong>pache2:<strong>M<strong>ySQL:<strong>P<strong>HP)
 
