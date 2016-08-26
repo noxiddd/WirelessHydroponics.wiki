@@ -5,6 +5,9 @@
 Block Diagram
 ![Block Diagram](https://github.com/noxiddd/WirelessHydroponics/blob/master/WirelessHydroponics.png)
 
+Block Diagram->2
+![Block Diagram2](https://github.com/noxiddd/WirelessHydroponics/blob/master/Hydroponics%20block2.png)
+
 The website is mainly written in html and php.
 
 
