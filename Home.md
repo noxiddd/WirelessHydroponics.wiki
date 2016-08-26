@@ -18,7 +18,7 @@ The code checks for the presence of an Arduino, if not there it prompts the user
 
 If arduino found, several form buttons are displayed that allow the user to toggle specific solenoid valves on or off, there is also a pin linked to the air pump. Which can also be toggled.
 
-![Homepage](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-24%2022-29-58.png)
+![Homepage](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-26%2001-08-37.png)
 
 Analog read is used to interact with the sensor and the value is printed to the screen without the page being updated. This is achieved using javascript which interacts with the php code which interacts with the port.
 
