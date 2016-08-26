@@ -37,5 +37,7 @@ Upon doing this a file index.html was created as the default page, this was modi
 
 
 ##Note:
-Arduino resets everytime a character is sent, causing unexpected behaviour, to fix this put a ~10uF capacitor(electrolytic or otherwise) from the reset pin to ground, this prevents the arduino from resetting and it will behave as expected.
+-Arduino resets everytime a character is sent, causing unexpected behaviour, to fix this put a ~10uF capacitor(electrolytic or otherwise) from the reset pin to ground, this prevents the arduino from resetting and it will behave as expected.
+
+-to read from serial port in php, use fread, make sure at fopen() you have "r+w" and not just w+ or w or else it wont work
 
