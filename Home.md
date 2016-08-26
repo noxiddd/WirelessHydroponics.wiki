@@ -20,7 +20,7 @@ If arduino found, several form buttons are displayed that allow the user to togg
 
 ![Homepage](https://github.com/noxiddd/WirelessHydroponics/blob/master/Screenshot%20from%202016-08-24%2022-29-58.png)
 
-There are issues reading from the arduino.
+Analog read is used to interact with the sensor and the value is printed to the screen without the page being updated. This is achieved using javascript which interacts with the php code which interacts with the port.
 
 <strong>Methodology<strong>
 
