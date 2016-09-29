@@ -36,6 +36,8 @@ A lamp server was installed(<strong>L</strong>inux:<strong>A</strong>pache2:<str
 
 Upon doing this a file index.html was created as the default page, this was modified to index.php to run php code. The homepage.php file uses php to open a port at 9600 baud for the arduino, and send a character to the arduino when a button is pressed, there is [code](https://github.com/noxiddd/WirelessHydroponics/blob/master/web_php_duino.ino) running on the arduino that listens to the port for these characters and toggles a pin depending on the characters.
 
+The data from the sensors is logged into a mysql database using PHP, the data can then be used to generate graphs which are useful for determining trends etc during the use of the systems.
+
 
 ##Note:
 -Arduino resets everytime a character is sent, causing unexpected behaviour, to fix this put a ~10uF capacitor(electrolytic or otherwise) from the reset pin to ground, this prevents the arduino from resetting and it will behave as expected.
